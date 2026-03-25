@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para mi amor 💖</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(to bottom, #ff9a9e, #fad0c4);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        font-family: 'Arial', sans-serif;
+        color: white;
+        overflow: hidden;
+    }
+
+    .container {
+        position: relative;
+        width: 90%;
+        max-width: 500px;
+        text-align: center;
+    }
+
+    /* POEMA CON SCROLL */
+    .poem {
+        height: 400px;
+        overflow-y: auto;
+        padding: 15px;
+        margin-bottom: 20px;
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 16px;
+        line-height: 1.5;
+        color: black;
+        background: rgba(255,255,255,0.05);
+        border-radius: 10px;
+        backdrop-filter: blur(5px);
+    }
+
+    /* SCROLL BONITO */
+    .poem::-webkit-scrollbar {
+        width: 5px;
+    }
+
+    .poem::-webkit-scrollbar-thumb {
+        background: pink;
+        border-radius: 10px;
+    }
+
+ /* Corazón */
+    .heart {
+        width: 100px;
+        height: 100px;
+        background: red;
+        position: relative;
+        transform: rotate(-45deg);
+        animation: beat 1s infinite;
+        margin: 0 auto;
+    }
+
+    .heart::before,
+    .heart::after {
+        content: "";
+        width: 100px;
+        height: 100px;
+        background: red;
+        border-radius: 50%;
+        position: absolute;
+    }
+
+    .heart::before {
+        top: -50px;
+        left: 0;
+    }
+
+    .heart::after {
+        left: 50px;
+        top: 0;
+    }
+
+    @keyframes beat {
+        0%, 100% {
+            transform: scale(1) rotate(-45deg);
+        }
+        50% {
+            transform: scale(1.2) rotate(-45deg);
+        }
+    }
+
+
+    /* FLORES */
+    .flower {
+        position: absolute;
+        transform: scale(0.8);
+    }
+
+    .left { left: -120px; top: 50px; }
+    .right { right: -120px; top: 50px; }
+
+    .stem {
+        width: 4px;
+        height: 100px;
+        background: #3cff9b;
+        margin: auto;
+    }
+
+    .leaf {
+        width: 25px;
+        height: 12px;
+        background: #3cff9b;
+        border-radius: 50%;
+        position: absolute;
+    }
+
+    .leaf1 { top: 70px; left: 10px; transform: rotate(-30deg); }
+    .leaf2 { top: 70px; right: 10px; transform: rotate(30deg); }
+
+    .petals {
+        position: relative;
+        width: 70px;
+        height: 70px;
+        margin: auto;
+    }
+
+    .petal {
+        width: 25px;
+        height: 25px;
+        background: #ffcc00;
+        border-radius: 50%;
+        position: absolute;
+        box-shadow: 0 0 10px #ffcc00;
+    }
+
+    .p1 { top: 0; left: 22px; }
+    .p2 { top: 8px; left: 0; }
+    .p3 { top: 8px; right: 0; }
+    .p4 { bottom: 8px; left: 0; }
+    .p5 { bottom: 8px; right: 0; }
+    .p6 { bottom: 0; left: 22px; }
+
+    .center {
+        width: 25px;
+        height: 25px;
+        background: #cc6600;
+        border-radius: 50%;
+        position: absolute;
+        top: 22px;
+        left: 22px;
+    }
+
+    h1 {
+        font-size: 22px;
+        margin-top: 10px;
+        font-family: 'Cormorant Garamond', serif;
+        color: black;
+    }
+
+    p {
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 16px;
+        color: black;
+    }
+    
+</style>
+</head>
+
+<body>
+<div class="container">
+
+    <!-- POEMA -->
+    <div class="poem">
+        Eres la respuesta de Dios,<br>
+        eres mi oración.<br><br>
+
+        Suena a cliché,<br>
+        pero nunca había amado<br>
+        de la forma en que te amo a ti.<br><br>
+
+        Estar a tu lado<br>
+        es lo que calma mi corazón.<br><br>
+
+        Tu presencia<br>
+        es como un campo de girasoles,<br>
+        como mirar el atardecer frente al mar…<br>
+        esa tranquilidad,<br>
+        esos colores,<br>
+        ese silencio,<br>
+        esa paz.<br><br>
+
+        Eso es lo que vive en mí<br>
+        al verte,<br>
+        al tocar tu cabello,<br>
+        al acariciar tu piel,<br>
+        al mirarte a los ojos.<br><br>
+
+        Es la paz que encuentro<br>
+        al estar contigo.<br><br>
+
+        Sé que no te necesito<br>
+        para ser feliz,<br>
+        para estar completo…<br>
+        no te necesito.<br><br>
+
+        Sin embargo,<br>
+        te quiero.<br><br>
+
+        Quiero que estés presente<br>
+        todos mis días,<br>
+        por el resto de mi vida.<br><br>
+
+        No te miento<br>
+        cuando te digo<br>
+        que eres mi todo.<br><br>
+
+        Eres esa paz,<br>
+        ese amor<br>
+        que siento al mirar el cielo,<br>
+        al escuchar los pájaros cantar,<br>
+        al sentir la brisa en mi piel.<br><br>
+
+        Eres…<br>
+        y estás<br>
+        en todo lo que puedo ver,<br>
+        sentir,<br>
+        escuchar,<br>
+        oler<br>
+        y tocar<br>
+        en cada uno de mis días.
+    </div>
+    <br>
+    <br>
+
+    <!-- FLORES -->
+    <div class="flower left">
+        <div class="petals">
+            <div class="petal p1"></div>
+            <div class="petal p2"></div>
+            <div class="petal p3"></div>
+            <div class="petal p4"></div>
+            <div class="petal p5"></div>
+            <div class="petal p6"></div>
+            <div class="center"></div>
+        </div>
+        <div class="stem"></div>
+        <div class="leaf leaf1"></div>
+        <div class="leaf leaf2"></div>
+    </div>
+
+    <div class="flower right">
+        <div class="petals">
+            <div class="petal p1"></div>
+            <div class="petal p2"></div>
+            <div class="petal p3"></div>
+            <div class="petal p4"></div>
+            <div class="petal p5"></div>
+            <div class="petal p6"></div>
+            <div class="center"></div>
+        </div>
+        <div class="stem"></div>
+        <div class="leaf leaf1"></div>
+        <div class="leaf leaf2"></div>
+    </div>
+
+    <!-- CORAZÓN -->
+    <div class="heart"></div>
+    <br>
+    <br>
+    <h1>💖 Feliz 4 Meses Juntos💖</h1>
+    <p> Mi amorcito de mi vida, cada día contigo es especial. Gracias por estos 4 meses llenos de felicidad. Te amo muchísimo 💕 </p> </div>
+
+</div>
+</body>
+</html>
